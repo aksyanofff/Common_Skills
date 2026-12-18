@@ -1,0 +1,4 @@
+interface:
+  display_name: "Промпты для GPT-6.3 Astra"
+  short_description: "Превращает описание задачи в готовый промпт для Astra"
+  default_prompt: "Используй $astra-prompt, чтобы превратить мою задачу в готовый промпт для GPT-6.3 Astra."
