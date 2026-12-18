@@ -1,0 +1,3 @@
+interface:
+  display_name: "Полигон LibreChat"
+  short_description: "Проверка и запуск сервисов полигона Directum Projects"
